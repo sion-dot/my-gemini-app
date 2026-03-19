@@ -1,0 +1,5 @@
+{
+  "name": "QuickBite Finder",
+  "description": "Smart restaurant recommendations based on your location, price preference, and travel mode using Google Maps data.",
+  "requestFramePermissions": ["geolocation"]
+}
